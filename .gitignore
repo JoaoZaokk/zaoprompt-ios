@@ -1,0 +1,9 @@
+# Repositório público de documentação/suporte do ZaoPrompt.
+# O código-fonte NÃO é publicado: whitelist — tudo ignorado, exceto docs.
+*
+!.gitignore
+!README.md
+!PRIVACY.md
+!LICENSE
+!docs/
+!docs/**
