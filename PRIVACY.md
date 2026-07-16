@@ -4,7 +4,7 @@
 
 ## Resumo
 
-O ZaoPrompt **não coleta, não armazena e não compartilha nenhum dado pessoal**. Não há cadastro, não há analytics, não há anúncios e não há servidores nossos envolvidos no uso do app.
+O ZaoPrompt **não coleta nenhum dado pessoal**. Não há cadastro nem anúncios. Opcionalmente (com desativação a qualquer momento), o app envia **diagnósticos anônimos** para nos ajudar a corrigir erros — detalhes abaixo.
 
 ## Seus dados ficam no seu aparelho
 
@@ -12,6 +12,16 @@ O ZaoPrompt **não coleta, não armazena e não compartilha nenhum dado pessoal*
 - **Câmera e microfone**: usados exclusivamente para gravar seus vídeos quando você toca em gravar. Nada é transmitido.
 - **Vídeos gravados**: salvos no app Fotos do seu aparelho (ou na pasta do app no Arquivos, caso o acesso às Fotos esteja negado). Nunca saem do seu aparelho.
 - **Documentos importados** (PDF, RTF, TXT): lidos apenas para criar o roteiro local.
+
+## Diagnósticos anônimos (opcional, com opt-out)
+
+Para encontrar e corrigir defeitos, o app pode enviar ao nosso servidor **diagnósticos anônimos**:
+
+- **O que é enviado**: eventos de uso com nomes fixos (ex.: "gravação salva", "importação falhou"), erros técnicos (domínio, código e mensagem do sistema), relatórios de travamento/crash gerados pelo iOS, versão do app/iOS, modelo genérico do aparelho (ex.: "iPhone") e idioma.
+- **O que NUNCA é enviado**: seus roteiros, seus vídeos, seu nome, e-mail, contatos, localização ou qualquer identificador de publicidade.
+- **Identificador**: um código aleatório gerado no aparelho, sem qualquer vínculo com você. Não cruzamos esses dados com outras fontes nem os usamos para rastreamento.
+- **Como desligar**: Ajustes do app › Privacidade › "Compartilhar diagnósticos anônimos".
+- **Onde ficam**: em servidor próprio, sem repasse a terceiros e sem uso comercial.
 
 ## Compras
 
